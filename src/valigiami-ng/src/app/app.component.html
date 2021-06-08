@@ -2,6 +2,7 @@
   <span>ValigiaMi</span>
 </mat-toolbar>
 
+<div class="padded">
 <p>
   The expected temperature:
   <mat-button-toggle-group [formControl]="tempControl" name="temp" aria-label="Temperature">
@@ -68,6 +69,11 @@
 
 <!-- RESULTS -->
 <ng-container *ngIf="selection$|async; let data">
+  <p>
+  Note: some items are listed as 1, but it's intended to just be a reminder to
+  bring enough (e.g. contact lenses might be monthly or daily, and we don't know
+  that).
+  </p>
   <table mat-table [dataSource]="data" class="mat-elevation-z3 full-width">
 
     <!--- Note that these columns can be defined in any order.
@@ -96,3 +102,4 @@
     <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
   </table>
 </ng-container>
+<div>
