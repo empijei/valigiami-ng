@@ -196,17 +196,17 @@ interface Cluster {
 
 const DATA: Cluster[] = [
   {
-    "name": "GUARDAROBA",
+    "name": "Wardrobe",
     "items": [
       {
-        "name": "MUTANDE",
+        "name": "Underwear",
         "waypoints": [
           { "day": 1, "count": 1 },
           { "day": 15, "count": 15 }
         ],
       },
       {
-        "name": "CALZE",
+        "name": "Socks",
         "waypoints": [
           { "day": 1, "count": 1 },
           { "day": 15, "count": 15 }
@@ -217,7 +217,7 @@ const DATA: Cluster[] = [
         },
       },
       {
-        "name": "PIGIAMA",
+        "name": "Pajamas",
         "waypoints": [
           { "day": 1, "count": 0 },
           { "day": 2, "count": 1 },
@@ -226,7 +226,7 @@ const DATA: Cluster[] = [
         ],
       },
       {
-        "name": "REGGISENO",
+        "name": "Bra",
         "waypoints": [
           { "day": 1, "count": 1 },
           { "day": 18, "count": 4 }
@@ -244,7 +244,7 @@ const DATA: Cluster[] = [
         }
       },
       {
-        "name": "MAGLIETTA",
+        "name": "T-Shirts",
         "waypoints": [
           { "day": 1, "count": 1 },
           { "day": 15, "count": 6 },
@@ -261,7 +261,7 @@ const DATA: Cluster[] = [
         },
       },
       {
-        "name": "CAMICIA_O_VESTITO_ELEGANTE",
+        "name": "Shirt or formal clothes",
         "waypoints": [
           { "day": 1, "count": 0 },
           { "day": 2, "count": 1 },
@@ -275,7 +275,7 @@ const DATA: Cluster[] = [
         },
       },
       {
-        "name": "FELPA_O_GOLF",
+        "name": "Sweater",
         "waypoints": [
           { "day": 1, "count": 1 },
           { "day": 20, "count": 3 }
@@ -290,7 +290,7 @@ const DATA: Cluster[] = [
         },
       },
       {
-        "name": "GONNE_O_VESTITO",
+        "name": "Skirt or dress",
         "waypoints": [
           { "day": 1, "count": 1 },
           { "day": 20, "count": 3 }
@@ -307,7 +307,7 @@ const DATA: Cluster[] = [
         }
       },
       {
-        "name": "PANTALONI_CORTI",
+        "name": "Shorts",
         "waypoints": [
           { "day": 1, "count": 1 },
           { "day": 18, "count": 3 }
@@ -327,7 +327,7 @@ const DATA: Cluster[] = [
         }
       },
       {
-        "name": "PANTALONI_LUNGHI",
+        "name": "Pants",
         "waypoints": [
           { "day": 1, "count": 1 },
           { "day": 5, "count": 2 },
@@ -347,7 +347,7 @@ const DATA: Cluster[] = [
         }
       },
       {
-        "name": "SCARPE_O_SANDALI",
+        "name": "Shoes or Sandals",
         "waypoints": [
           { "day": 1, "count": 1 },
           { "day": 20, "count": 3 }
@@ -364,7 +364,7 @@ const DATA: Cluster[] = [
         }
       },
       {
-        "name": "GIACCA",
+        "name": "Jacket or Coat",
         "waypoints": [
           { "day": 1, "count": 1 },
           { "day": 20, "count": 2 }
@@ -377,10 +377,10 @@ const DATA: Cluster[] = [
     ],
   },
   {
-    "name": "ACCESSORI",
+    "name": "Utilities",
     "items": [
       {
-        "name": "CRAVATTA",
+        "name": "Tie",
         "waypoints": [
           { "day": 1, "count": 1 },
           { "day": 12, "count": 2 }
@@ -394,52 +394,52 @@ const DATA: Cluster[] = [
         }
       },
       {
-        "name": "CINTURA",
+        "name": "Belt",
         "waypoints": [
           { "day": 1, "count": 1 },
           { "day": 20, "count": 3 }
         ],
       },
-      { "name": "GIOIELLI" },
-      { "name": "OCCHIALI_DA_SOLE" },
-      { "name": "CAPPELLO" },
+      { "name": "Jewelry" },
+      { "name": "Sunglasses" },
+      { "name": "Hat" },
       {
-        "name": "GUANTI",
+        "name": "Gloves",
         "weatherCoefficient": {
           "hot": -1.0,
         },
         "only_if": ["cold", "very_cold"],
       },
       {
-        "name": "BORSA",
+        "name": "Purse",
         "gender": {
           "M": -1.0,
           "F": 0.0
         }
       },
       {
-        "name": "BORSELLO_O_SACCA",
+        "name": "Small backpack",
         "gender": {
           "M": 0.0,
           "F": -1.0
         }
       },
       {
-        "name": "BORSA_24_ORE",
+        "name": "Briefcase",
         "only_if": ["work"]
       }
     ],
   },
   {
-    "name": "DA_NON_DIMENTICARE",
+    "name": "Must not forget",
     "items": [
-      { "name": "CELLULARE_E_CARICATORE" },
-      { "name": "DOCUMENTI" },
-      { "name": "SOLDI" },
-      { "name": "CARTA_PENNA" },
-      { "name": "KIT_MEDICO" },
+      { "name": "Phone and Charger" },
+      { "name": "Travel documents and Documents" },
+      { "name": "Cash and credit cards" },
+      { "name": "Paper and Pen" },
+      { "name": "Emergency kit" },
       {
-        "name": "LENZUOLA",
+        "name": "Bedsheets",
         "waypoints": [
           { "day": 1, "count": 0 },
           { "day": 2, "count": 1 }
@@ -447,24 +447,24 @@ const DATA: Cluster[] = [
         "only_if": ["apartment"]
       },
       {
-        "name": "OMBRELLO_O_IMPERMEABILE",
+        "name": "Umbrella or Raincoat",
         "only_if": ["rain"]
       },
       {
-        "name": "CREMA_SOLARE",
+        "name": "Sunscreen",
         "only_if": ["mountain", "sea"]
       },
       {
-        "name": "ANTI_ZANZARE",
+        "name": "Mosquitoes repellent",
         "only_if": ["hot"],
       }
     ],
   },
   {
-    "name": "BATHROOM",
+    "name": "Bathroom",
     "items": [
       {
-        "name": "ACCAPPATOIO",
+        "name": "Bathrobe",
         "waypoints": [
           { "day": 1, "count": 0 },
           { "day": 2, "count": 1 }
@@ -475,7 +475,7 @@ const DATA: Cluster[] = [
         "only_if": ["apartment", "camping"]
       },
       {
-        "name": "ASCIUGAMANO",
+        "name": "Towel",
         "waypoints": [
           { "day": 1, "count": 0 },
           { "day": 2, "count": 1 }
@@ -483,22 +483,14 @@ const DATA: Cluster[] = [
         "only_if": ["apartment", "camping"]
       },
       {
-        "name": "PANTOFOLE",
+        "name": "Slippers",
         "waypoints": [
           { "day": 1, "count": 0 },
           { "day": 2, "count": 1 }
         ],
       },
       {
-        "name": "PHON",
-        "waypoints": [
-          { "day": 1, "count": 0 },
-          { "day": 2, "count": 1 }
-        ],
-        "only_if": ["apartment", "camping"]
-      },
-      {
-        "name": "SAPONE",
+        "name": "Hair drier",
         "waypoints": [
           { "day": 1, "count": 0 },
           { "day": 2, "count": 1 }
@@ -506,7 +498,7 @@ const DATA: Cluster[] = [
         "only_if": ["apartment", "camping"]
       },
       {
-        "name": "SHAMPOO",
+        "name": "Soap",
         "waypoints": [
           { "day": 1, "count": 0 },
           { "day": 2, "count": 1 }
@@ -514,75 +506,76 @@ const DATA: Cluster[] = [
         "only_if": ["apartment", "camping"]
       },
       {
-        "name": "PROFUMO",
+        "name": "Shampoo",
+        "waypoints": [
+          { "day": 1, "count": 0 },
+          { "day": 2, "count": 1 }
+        ],
+        "only_if": ["apartment", "camping"]
+      },
+      {
+        "name": "Perfume",
         "waypoints": [
           { "day": 1, "count": 0 },
           { "day": 2, "count": 1 }
         ],
       },
       {
-        "name": "DEODORANTE",
+        "name": "Deodorant",
+        "waypoints": [
+          { "day": 1, "count": 0 },
+          { "day": 2, "count": 1 }
+        ],
+      },
+      { "name": "Glasses" },
+      { "name": "Contact lenses" },
+      {
+        "name": "Toothbrush and Toothpaste",
         "waypoints": [
           { "day": 1, "count": 0 },
           { "day": 2, "count": 1 }
         ],
       },
       {
-        "name": "GEL_CAPELLI",
+        "name": "Floss",
         "waypoints": [
           { "day": 1, "count": 0 },
           { "day": 2, "count": 1 }
         ],
       },
-      { "name": "OCCHIALI" },
-      { "name": "LENTI_A_CONTATTO" },
+      { "name": "Contraceptives" },
+      { "name": "Tissues" },
+      { "name": "Medicines" },
       {
-        "name": "SPAZZOLINO_E_DENTIFRICIO",
-        "waypoints": [
-          { "day": 1, "count": 0 },
-          { "day": 2, "count": 1 }
-        ],
-      },
-      {
-        "name": "FILO_INTERDENTALE",
-        "waypoints": [
-          { "day": 1, "count": 0 },
-          { "day": 2, "count": 1 }
-        ],
-      },
-      { "name": "CONTRACCETTIVI" },
-      { "name": "FAZZOLETTI" },
-      { "name": "FARMACI" },
-      {
-        "name": "TAGLIAUNGHIE",
+        "name": "Nail clipper",
         "waypoints": [
           { "day": 1, "count": 0 },
           { "day": 4, "count": 1 }
         ],
       },
       {
-        "name": "PETTINE",
+        "name": "Comb",
         "waypoints": [
           { "day": 1, "count": 0 },
           { "day": 1, "count": 1 }
         ],
       },
       {
-        "name": "SPAZZOLA",
+        "name": "Brush",
         "gender": {
           "M": -1.0,
           "F": 0.0
         }
       },
       {
-        "name": "RASOIO",
+        "name": "Razor",
         "waypoints": [
           { "day": 1, "count": 0 },
           { "day": 1, "count": 1 }
         ],
       },
       {
-        "name": "SCHIUMA_DA_BARBA",
+        "name": "Shaving foam",
         "waypoints": [
           { "day": 1, "count": 0 },
           { "day": 1, "count": 1 }
@@ -593,7 +586,7 @@ const DATA: Cluster[] = [
         }
       },
       {
-        "name": "DOPO_BARBA",
+        "name": "Aftershave",
         "waypoints": [
           { "day": 1, "count": 0 },
           { "day": 1, "count": 1 }
@@ -604,28 +597,28 @@ const DATA: Cluster[] = [
         }
       },
       {
-        "name": "SPECCHIETTO",
+        "name": "Mirror",
         "gender": {
           "M": -1.0,
           "F": 0.0
         }
       },
       {
-        "name": "ELASTICI_E_MOLLETTE",
+        "name": "Hair bands and Hairpins",
         "gender": {
           "M": -1.0,
           "F": 0.0
         }
       },
       {
-        "name": "TRUCCHI",
+        "name": "Makeup",
         "gender": {
           "M": -1.0,
           "F": 0.0
         }
       },
       {
-        "name": "KIT_EPILAZIONE",
+        "name": "Shaving kit",
         "waypoints": [
           { "day": 1, "count": 0 },
           { "day": 4, "count": 1 }
@@ -636,7 +629,7 @@ const DATA: Cluster[] = [
         }
       },
       {
-        "name": "ASSORBENTI_E_TAMPONI",
+        "name": "Tampons",
         "gender": {
           "M": -1.0,
           "F": 0.0
@@ -645,43 +638,44 @@ const DATA: Cluster[] = [
     ]
   },
   {
-    "name": "TECH",
+    "name": "Tech",
     "items": [
-      { "name": "PC_E_CARICATORE" },
-      { "name": "TABLET_E_CARICATORE" },
-      { "name": "EBOOK_E_EREADER" },
-      { "name": "USB" },
-      { "name": "MP3_CUFFIE_E_CARICATORE" },
-      { "name": "CARICABATTERIE_PORTATILE" }
+      { "name": "Laptop and charger" },
+      { "name": "Tablet and charger" },
+      { "name": "Ebook reader" },
+      { "name": "USB drive" },
+      { "name": "Headset" },
+      { "name": "Power Pack" }
     ],
     "travel_tags": ["tech"]
   },
   {
-    "name": "ESTERO",
+    "name": "Abroad",
     "items": [
-      { "name": "PASSAPORTO" },
-      { "name": "ASSICURAZIONE_MEDICA" },
-      { "name": "CERTIFICATI_MEDICI" },
-      { "name": "CERTIFICATI_VACCINAZIONI" },
-      { "name": "BUSTA_TRASPARENTE" },
-      { "name": "DIZIONARIO" },
-      { "name": "ADATTATORE_PRESA" },
-      { "name": "SOLDI_ESTERI" }
+      { "name": "Passport" },
+      { "name": "Medical insurance" },
+      { "name": "Medical certificates" },
+      { "name": "Vaccinations certificates" },
+      { "name": "Transparent envelopes" },
+      { "name": "Dictionary" },
+      { "name": "Mobile data plan" },
+      { "name": "Power socket adapter" },
+      { "name": "Foreign currency cash" }
     ],
     "travel_tags": ["abroad"]
   },
   {
-    "name": "SWIM",
+    "name": "Swim",
     "items": [
       {
-        "name": "COSTUME",
+        "name": "Swimsuit",
         "waypoints": [
           { "day": 1, "count": 1 },
           { "day": 15, "count": 4 }
         ],
       },
       {
-        "name": "COPRI_COSTUME",
+        "name": "Beach clothes",
         "waypoints": [
           { "day": 1, "count": 1 }
         ],
@@ -691,90 +685,88 @@ const DATA: Cluster[] = [
         }
       },
       {
-        "name": "TELO_DA_MARE",
+        "name": "Beach towel",
         "waypoints": [
           { "day": 1, "count": 1 },
           { "day": 15, "count": 2 }
         ],
       },
-      { "name": "LIBRI_E_RIVISTE" },
-      { "name": "CARTE_DA_GIOCO" },
-      { "name": "CIABATTE_DA_SPIAGGIA" },
-      { "name": "DOPOSOLE" },
-      { "name": "BORSA_DA_MARE" }
+      { "name": "Books and Magazines" },
+      { "name": "Playing cards" },
+      { "name": "Beach Slippers" },
+      { "name": "After sun lotion" },
+      { "name": "Beach bag" }
     ],
     "travel_tags": ["swim"]
   },
   {
-    "name": "HIKING",
+    "name": "Hiking",
     "items": [
       {
-        "name": "MAGLIA_TERMICA",
+        "name": "Thermic clothes",
         "weatherCoefficient": {
           "hot": -1.0,
         },
       },
-      { "name": "CALZETTONI_HIKING" },
+      { "name": "Hiking socks" },
       { "name": "K-WAY" },
-      { "name": "BASTONI_O_RACCHETTE" },
-      { "name": "SCARPONI_HIKING" },
-      { "name": "BORRACCIA_HIKING" },
-      { "name": "ZAINO_DA_MONTAGNA" },
-      { "name": "COLTELLO_MULTIUSO" },
-      { "name": "MARSUPIO" }
+      { "name": "Walking sticks" },
+      { "name": "Hiking boots" },
+      { "name": "Flask" },
+      { "name": "Mountain Backpack" },
+      { "name": "Swiss-army knife" },
+      { "name": "Fanny pack" }
     ],
     "travel_tags": ["hiking"]
   },
   {
-    "name": "CAMPING",
+    "name": "Camping",
     "items": [
-      { "name": "SACCO_A_PELO" },
-      { "name": "SACCO_LENZUOLO" },
-      { "name": "TENDA" },
-      { "name": "TORCIA" },
-      { "name": "LANTERNA" },
-      { "name": "CUCINA_DA_CAMPO" },
-      { "name": "PRANZO_AL_SACCO" },
-      { "name": "BORSA_TERMICA" },
-      { "name": "BORRACCIA_CAMPING" },
-      { "name": "CARTA_IGIENICA" }
+      { "name": "Sleeping bag" },
+      { "name": "Sheet bag" },
+      { "name": "Tent" },
+      { "name": "Torch" },
+      { "name": "Lantern" },
+      { "name": "Portable kitchen" },
+      { "name": "Lunch and food" },
+      { "name": "Thermal bag" },
+      { "name": "Hiking Flask" },
+      { "name": "Toilet paper" }
     ],
     "travel_tags": ["camping"]
   },
   {
-    "name": "SPORT",
+    "name": "Sport",
     "items": [
-      { "name": "SCARPE_SPORT" },
+      { "name": "Sport shoes" },
       {
-        "name": "MAGLIA_TERMICA",
+        "name": "Thermic clothes",
         "weatherCoefficient": {
           "hot": -1.0,
         },
       },
-      { "name": "COMPLETO_SPORTIVO" },
-      { "name": "GIACCA_SPORT" },
-      { "name": "SALVIETTA" },
-      { "name": "MP3_CUFFIE_E_CARICATORE_SPORT" },
-      { "name": "BORRACCIA_SPORT" }
+      { "name": "Sport suit" },
+      { "name": "Sport jacket" },
+      { "name": "Towel" },
+      { "name": "Sport Flask" }
     ],
     "travel_tags": ["sport"]
   },
   {
-    "name": "SNOW_SPORT",
+    "name": "Snow Sport",
     "items": [
-      { "name": "RACCHETTE" },
-      { "name": "SCI" },
-      { "name": "SNOWBOARD" },
-      { "name": "SCARPONI_SCI" },
-      { "name": "CASCO" },
-      { "name": "MASCHERA" },
-      { "name": "TUTA_SCI" },
-      { "name": "GUANTI_SCI" },
-      { "name": "CALZETTONI_SCI" },
-      { "name": "ABBIGLIAMENTO_SCI" },
-      { "name": "DOPOSCI" },
-      { "name": "CIASPOLE" },
-      { "name": "ZAINETTO_MONTAGNA" }
+      { "name": "Snow canes" },
+      { "name": "Skis" },
+      { "name": "Snowboard" },
+      { "name": "Ski Shoes" },
+      { "name": "Helmet" },
+      { "name": "Ski mask" },
+      { "name": "Ski suit" },
+      { "name": "Ski gloves" },
+      { "name": "Ski socks" },
+      { "name": "After-ski shoes" },
+      { "name": "Snow Shoes" },
+      { "name": "Hiking backpack" }
     ],
     "travel_tags": ["snow"]
   }

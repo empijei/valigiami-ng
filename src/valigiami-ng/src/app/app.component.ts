@@ -75,7 +75,8 @@ export class AppComponent implements AfterViewInit {
   // Results
   displayedColumns = ['name', 'quantity', 'checked'];
   displayName(label: string) {
-    return label.toLowerCase().replaceAll("_", " ");
+    // TODO
+    return label;
   }
   displayQuantity(qty: number) {
     return Math.round(qty);

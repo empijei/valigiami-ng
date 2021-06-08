@@ -2,23 +2,6 @@
   <span>ValigiaMi</span>
 </mat-toolbar>
 
-<!--
-  <p> Average Temperature {{avgTemp}}°C
-  <mat-slider 
-  aria-label="average temperature"
-  thumbLabel
-  [displayWith]="tempFormatLabel"
-  tickInterval="1"
-  step="1"
-  min="-30"
-  max="56"
-  [(ngModel)]="avgTemp"
-  [formControl]="tempControl"
-  >
-  </mat-slider>
-  </p>
--->
-
 <p>
   The expected temperature:
   <mat-button-toggle-group [formControl]="tempControl" name="temp" aria-label="Temperature">
@@ -76,7 +59,7 @@
 <p>
   <mat-chip-list aria-label="Modifiers" selectable multiple>
     <mat-chip #chip="matChip" *ngFor="let modifier of allModifiers" selectable="true"
-      multiple="true" [value]="modifier" class="capitalize"
+      multiple="true" [value]="modifier"
       (click)="toggleModifier(chip, modifier)">
       {{modifier}}
     </mat-chip>
@@ -93,7 +76,7 @@
     <!-- Position Column -->
     <ng-container matColumnDef="name">
       <th mat-header-cell *matHeaderCellDef> Name </th>
-      <td mat-cell *matCellDef="let item" class="capitalize"> {{displayName(item.name)}} </td>
+      <td mat-cell *matCellDef="let item"> {{displayName(item.name)}} </td>
     </ng-container>
 
     <!-- Name Column -->
