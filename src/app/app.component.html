@@ -1,5 +1,10 @@
 <mat-toolbar>
   <span>ValigiaMi</span>
+  <span class="spacer"></span>
+  <button matTooltip="Share this luggage" *ngIf="this.share" mat-icon-button
+    [cdkCopyToClipboard]="getShareLink()" (click)="shareClick()">
+    <mat-icon>share</mat-icon>
+  </button>
 </mat-toolbar>
 
 <div class="padded">
@@ -58,12 +63,8 @@
   </p>
 
   <p>
-    <mat-chip-list aria-label="Modifiers" selectable multiple>
-      <mat-chip #chip="matChip" *ngFor="let modifier of allModifiers" selectable="true"
-        multiple="true" [value]="modifier" (click)="toggleModifier(chip, modifier)">
-        {{modifier}}
-      </mat-chip>
-    </mat-chip-list>
+    <app-chips-select aria-label="Modifiers" [options]="allModifiers"
+      [formControl]="modifiersControl"> </app-chips-select>
   </p>
 
   <!-- RESULTS -->

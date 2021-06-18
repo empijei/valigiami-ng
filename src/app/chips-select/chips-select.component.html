@@ -1,0 +1,7 @@
+<mat-chip-list selectable multiple>
+    <mat-chip *ngFor="let option of options" [value]="option" #c="matChip"
+        (click)="toggleSelection(c)">
+        <mat-icon *ngIf="c.selected">check</mat-icon>
+        {{option}}
+    </mat-chip>
+</mat-chip-list>

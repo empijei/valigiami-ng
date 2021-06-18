@@ -17,6 +17,10 @@ import { MatTableModule } from '@angular/material/table';
 import { MatToolbarModule } from '@angular/material/toolbar';
 import { MatChipsModule } from '@angular/material/chips';
 import { ChipsSelectComponent } from './chips-select/chips-select.component';
+import { MatSnackBarModule } from '@angular/material/snack-bar';
+import { ClipboardModule } from '@angular/cdk/clipboard';
+import { MatButtonModule } from '@angular/material/button';
+import { MatTooltipModule } from '@angular/material/tooltip';
 
 @NgModule({
   declarations: [
@@ -26,7 +30,9 @@ import { ChipsSelectComponent } from './chips-select/chips-select.component';
   imports: [
     BrowserAnimationsModule,
     BrowserModule,
+    ClipboardModule,
     FormsModule,
+    MatButtonModule,
     MatButtonToggleModule,
     MatCheckboxModule,
     MatChipsModule,
@@ -38,8 +44,10 @@ import { ChipsSelectComponent } from './chips-select/chips-select.component';
     MatNativeDateModule,
     MatSlideToggleModule,
     MatSliderModule,
+    MatSnackBarModule,
     MatTableModule,
     MatToolbarModule,
+    MatTooltipModule,
     ReactiveFormsModule,
   ],
   providers: [],

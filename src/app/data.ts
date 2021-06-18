@@ -5,7 +5,6 @@ export function compute(
   days: number,
   modifiers: Set<string>,
 ) {
-  console.log({ temperature, rain, clothes, days, modifiers });
   const ret: Item[] = [];
   for (const c of DATA) {
     // Skip if category is not selected
@@ -156,7 +155,7 @@ export function getModifiers() {
     ...activities,
     ...places,
   ];
-  return modifiers;
+  return allModifiers;
 }
 
 
