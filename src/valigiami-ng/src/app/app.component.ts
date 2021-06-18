@@ -2,12 +2,12 @@ import { AfterViewInit, Component } from '@angular/core';
 import { MatSliderChange } from '@angular/material/slider';
 import { MatTableDataSource } from '@angular/material/table';
 import { MatChip } from '@angular/material/chips';
-import { Subject, range, combineLatest, BehaviorSubject } from "rxjs";
-import { map, tap, filter } from "rxjs/operators";
+import { Subject, range, combineLatest, BehaviorSubject, iif, Observable } from "rxjs";
+import { map, tap, filter, startWith } from "rxjs/operators";
 import { ThemePalette } from '@angular/material/core';
 import { FormGroup, FormControl } from '@angular/forms';
 
-import { compute } from './data';
+import { compute, getModifiers } from './data';
 
 @Component({
   selector: 'app-root',
@@ -35,18 +35,7 @@ export class AppComponent implements AfterViewInit {
   );
 
   // Modifiers
-  readonly modifiers: string[] = ['abroad'];
-  readonly accommodations: string[] = ['camping', 'hotel', 'apartment'];
-  readonly reason: string[] = ['leisure', 'work'];
-  readonly activities: string[] = ['sport', 'snow', 'tech', 'swim', 'hiking',];
-  readonly places: string[] = ['mountain', 'sea', 'city'];
-  readonly allModifiers: string[] = [
-    ...this.modifiers,
-    ...this.accommodations,
-    ...this.reason,
-    ...this.activities,
-    ...this.places,
-  ];
+  readonly allModifiers = getModifiers();
   private readonly modifiersSelection = new Set<string>();
   private readonly modifiers$ = new BehaviorSubject(this.modifiersSelection);
   toggleModifier(chip: MatChip, mod: string) {
@@ -60,13 +49,16 @@ export class AppComponent implements AfterViewInit {
   }
 
   // Overall selection
-  selection$ = combineLatest([
+  readonly selection$ = combineLatest([
     this.tempControl.valueChanges,
     this.rainControl.valueChanges,
     this.clothesStyleControl.valueChanges,
     this.days$,
     this.modifiers$,
   ]).pipe(
+    tap((values) => {
+      window.location.hash = JSON.stringify(values);
+    }),
     map(([temp, rain, clothes, days, modifiers]) =>
       compute(temp, rain, clothes, days, modifiers)
     ),
@@ -74,15 +66,13 @@ export class AppComponent implements AfterViewInit {
 
   // Results
   displayedColumns = ['name', 'quantity', 'checked'];
-  displayName(label: string) {
-    // TODO
-    return label;
-  }
   displayQuantity(qty: number) {
     return Math.round(qty);
   }
 
   ngAfterViewInit() {
+    // TODO: if we have hash load hash.
+
     // Queue to perform the change after it has been checked.
     queueMicrotask(() => {
       // Default values

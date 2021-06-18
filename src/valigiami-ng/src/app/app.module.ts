@@ -16,10 +16,12 @@ import { MatSlideToggleModule } from '@angular/material/slide-toggle';
 import { MatTableModule } from '@angular/material/table';
 import { MatToolbarModule } from '@angular/material/toolbar';
 import { MatChipsModule } from '@angular/material/chips';
+import { ChipsSelectComponent } from './chips-select/chips-select.component';
 
 @NgModule({
   declarations: [
-    AppComponent
+    AppComponent,
+    ChipsSelectComponent
   ],
   imports: [
     BrowserAnimationsModule,

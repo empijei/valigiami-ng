@@ -143,6 +143,23 @@ function applyTravelTypes(i: Item, mods: Set<string>) {
   }
 }
 
+export function getModifiers() {
+  const modifiers: string[] = ['abroad'];
+  const accommodations: string[] = ['camping', 'hotel', 'apartment'];
+  const reason: string[] = ['leisure', 'work'];
+  const activities: string[] = ['sport', 'snow', 'tech', 'swim', 'hiking',];
+  const places: string[] = ['mountain', 'sea', 'city'];
+  const allModifiers: string[] = [
+    ...modifiers,
+    ...accommodations,
+    ...reason,
+    ...activities,
+    ...places,
+  ];
+  return modifiers;
+}
+
+
 // DATA
 
 interface WeatherCoefficient {
@@ -511,7 +528,13 @@ const DATA: Cluster[] = [
           { "day": 1, "count": 0 },
           { "day": 2, "count": 1 }
         ],
-        "only_if": ["apartment", "camping"]
+      },
+      {
+        "name": "Hair conditioner",
+        "waypoints": [
+          { "day": 1, "count": 0 },
+          { "day": 2, "count": 1 }
+        ],
       },
       {
         "name": "Perfume",
