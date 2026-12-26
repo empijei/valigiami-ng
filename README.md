@@ -1,27 +1,25 @@
-# ValigiamiNg
+# ValigiaMi
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 12.0.3.
+A travel packing list single-page application built with **pure Lit** (Web Components) and native browser ES modules — no frameworks, no bundlers.
 
-## Development server
+## Architecture
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+- **Runtime dependency**: `lit` only, loaded directly in the browser via a standard `<script type="importmap">`.
+- **Compilation**: TypeScript (`tsc`) compiles `src/` directly to ES modules in `dist/`.
+- **Serving & Testing**: Standard Node.js built-ins only (`node:http` and `node:test`).
 
-## Code scaffolding
+## Features
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- **Smart packing suggestions** based on trip duration, expected temperature, rain forecast, clothes style, and travel activities/tags.
+- **Categorized interactive checklist** with progress tracking, collapsible categories, packed-item filtering, custom items, and print-friendly layout.
+- **Shareable URLs** via Base64-encoded hash state (compatible with legacy ValigiaMi links).
+- **Local persistence** for checked items and custom additions.
 
-## Build
+## Usage
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
-
-## Running unit tests
-
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
-
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+```bash
+npm install
+npm start        # Build into dist/ and serve at http://localhost:8080/
+npm test         # Compile and run tests with node --test
+npm run build    # Compile TypeScript and copy static files into dist/
+```
