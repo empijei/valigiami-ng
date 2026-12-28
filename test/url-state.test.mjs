@@ -5,7 +5,7 @@ import {
   calculateTripDays,
   decodeTripConfig,
   encodeTripConfig,
-} from '../dist/utils/url-state.js';
+} from '../out-tsc/utils/url-state.js';
 
 describe('url-state', () => {
   it('calculates days cleanly across YYYY-MM-DD dates', () => {

@@ -80,7 +80,7 @@ export class ChipsSelect extends LitElement {
     .chip[aria-pressed='true'] {
       background: var(--color-primary-tint, #f0fdfa);
       border-color: var(--color-primary, #0f766e);
-      color: var(--color-primary-hover, #115e59);
+      color: var(--color-primary-text, #115e59);
     }
 
     .check-icon {

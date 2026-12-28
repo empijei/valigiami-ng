@@ -86,7 +86,7 @@ export class PackingList extends LitElement {
     .packed-summary {
       font-size: 0.85rem;
       font-weight: 600;
-      color: var(--color-primary-hover, #115e59);
+      color: var(--color-primary-text, #115e59);
     }
 
     .list-actions {
@@ -121,7 +121,7 @@ export class PackingList extends LitElement {
     .action-btn[aria-pressed='true'] {
       background: var(--color-primary-tint, #f0fdfa);
       border-color: var(--color-primary, #0f766e);
-      color: var(--color-primary-hover, #115e59);
+      color: var(--color-primary-text, #115e59);
     }
 
     .progress-track {
@@ -186,7 +186,7 @@ export class PackingList extends LitElement {
     }
 
     .category-header:hover {
-      background: #f1f5f9;
+      background: var(--color-surface-hover, #f1f5f9);
     }
 
     .category-header-left {
@@ -217,9 +217,9 @@ export class PackingList extends LitElement {
     }
 
     .category-count.complete {
-      color: var(--color-success, #059669);
-      border-color: #a7f3d0;
-      background: #ecfdf5;
+      color: var(--color-success-text, #059669);
+      border-color: var(--color-success-border, #a7f3d0);
+      background: var(--color-success-soft, #ecfdf5);
     }
 
     .item-list {
@@ -243,7 +243,7 @@ export class PackingList extends LitElement {
     }
 
     .item-row.packed {
-      background: #fafbfc;
+      background: var(--color-surface-packed, #fafbfc);
     }
 
     .item-label {
@@ -291,8 +291,8 @@ export class PackingList extends LitElement {
       padding: 2px 8px;
       border-radius: var(--radius-pill, 999px);
       background: var(--color-primary-tint, #f0fdfa);
-      border: 1px solid #99f6e4;
-      color: var(--color-primary-hover, #115e59);
+      border: 1px solid var(--color-primary-border, #99f6e4);
+      color: var(--color-primary-text, #115e59);
       font-size: 0.8rem;
       font-weight: 700;
       font-variant-numeric: tabular-nums;
@@ -338,9 +338,14 @@ export class PackingList extends LitElement {
       padding: 9px 12px;
       border: 1px solid var(--color-border-strong, #cbd5e1);
       border-radius: var(--radius-sm, 8px);
+      background: var(--color-input-bg, var(--color-surface, #ffffff));
       font-family: inherit;
       font-size: 0.875rem;
       color: var(--color-text, #0f172a);
+    }
+
+    .custom-name::placeholder {
+      color: var(--color-text-subtle, #64748b);
     }
 
     .custom-qty {
@@ -348,6 +353,7 @@ export class PackingList extends LitElement {
       padding: 9px 8px;
       border: 1px solid var(--color-border-strong, #cbd5e1);
       border-radius: var(--radius-sm, 8px);
+      background: var(--color-input-bg, var(--color-surface, #ffffff));
       font-family: inherit;
       font-size: 0.875rem;
       text-align: center;
@@ -358,7 +364,7 @@ export class PackingList extends LitElement {
     .custom-qty:focus {
       outline: none;
       border-color: var(--color-primary, #0f766e);
-      box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.14);
+      box-shadow: 0 0 0 3px var(--color-focus-ring, rgba(15, 118, 110, 0.14));
     }
 
     .add-btn {
@@ -366,7 +372,7 @@ export class PackingList extends LitElement {
       border: none;
       border-radius: var(--radius-sm, 8px);
       background: var(--color-primary, #0f766e);
-      color: #ffffff;
+      color: var(--color-primary-on, #ffffff);
       font-family: inherit;
       font-size: 0.875rem;
       font-weight: 600;
@@ -385,9 +391,9 @@ export class PackingList extends LitElement {
       gap: 10px;
       padding: 12px 14px;
       border-radius: var(--radius-md, 12px);
-      background: #ecfdf5;
-      border: 1px solid #a7f3d0;
-      color: #065f46;
+      background: var(--color-success-soft, #ecfdf5);
+      border: 1px solid var(--color-success-border, #a7f3d0);
+      color: var(--color-success-text, #065f46);
       font-size: 0.9rem;
       font-weight: 600;
       margin-bottom: 16px;

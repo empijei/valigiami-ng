@@ -94,7 +94,7 @@ export class ValigiamiApp extends LitElement {
       border: none;
       border-radius: var(--radius-pill, 999px);
       background: var(--color-primary, #0f766e);
-      color: #ffffff;
+      color: var(--color-primary-on, #ffffff);
       font-family: inherit;
       font-size: 0.85rem;
       font-weight: 600;

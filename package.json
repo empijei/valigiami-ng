@@ -5,15 +5,21 @@
   "type": "module",
   "description": "Travel packing list single-page application built with pure Lit",
   "scripts": {
-    "build": "tsc && node scripts/copy-static.mjs",
-    "watch": "tsc --watch",
+    "build": "rollup -c",
+    "watch": "rollup -c -w",
     "start": "npm run build && node scripts/serve.mjs",
-    "test": "tsc && node --test test/*.test.mjs"
+    "typecheck": "tsc --noEmit",
+    "test": "tsc --outDir out-tsc && node --test test/*.test.mjs"
   },
   "dependencies": {
     "lit": "^3.2.1"
   },
   "devDependencies": {
+    "@rollup/plugin-node-resolve": "^16.1.0",
+    "@rollup/plugin-terser": "^1.1.0",
+    "@rollup/plugin-typescript": "^12.4.0",
+    "rollup": "^5.2.1",
+    "tslib": "^2.9.1",
     "typescript": "^5.7.2"
   }
 }

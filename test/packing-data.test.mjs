@@ -1,6 +1,6 @@
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
-import { compute, computeByCategory, getModifiers } from '../dist/data/packing-data.js';
+import { compute, computeByCategory, getModifiers } from '../out-tsc/data/packing-data.js';
 
 describe('packing-data', () => {
   it('exposes all 14 original modifiers', () => {

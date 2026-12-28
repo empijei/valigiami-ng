@@ -1,11 +1,11 @@
 # ValigiaMi
 
-A travel packing list single-page application built with **pure Lit** (Web Components) and native browser ES modules — no frameworks, no bundlers.
+A travel packing list single-page application built with **pure Lit** (Web Components), TypeScript, and Rollup.
 
 ## Architecture
 
-- **Runtime dependency**: `lit` only, loaded directly in the browser via a standard `<script type="importmap">`.
-- **Compilation**: TypeScript (`tsc`) compiles `src/` directly to ES modules in `dist/`.
+- **Runtime dependency**: `lit`, bundled into `dist/main.js` with Rollup.
+- **Compilation & Bundling**: Rollup + `@rollup/plugin-typescript` compiles `src/` and bundles dependencies into `dist/`.
 - **Serving & Testing**: Standard Node.js built-ins only (`node:http` and `node:test`).
 
 ## Features
@@ -20,6 +20,7 @@ A travel packing list single-page application built with **pure Lit** (Web Compo
 ```bash
 npm install
 npm start        # Build into dist/ and serve at http://localhost:8080/
+npm run watch    # Rebuild dist/ on file changes
 npm test         # Compile and run tests with node --test
-npm run build    # Compile TypeScript and copy static files into dist/
+npm run build    # Bundle TypeScript and copy static files into dist/
 ```

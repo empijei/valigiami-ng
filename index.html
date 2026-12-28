@@ -3,6 +3,17 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="theme-color"
+      content="#ffffff"
+      media="(prefers-color-scheme: light)"
+    />
+    <meta
+      name="theme-color"
+      content="#1e293b"
+      media="(prefers-color-scheme: dark)"
+    />
     <title>ValigiaMi — Travel Packing List</title>
     <meta
       name="description"
@@ -10,20 +21,6 @@
     />
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <link rel="stylesheet" href="./styles/global.css" />
-    <script type="importmap">
-      {
-        "imports": {
-          "lit": "./vendor/lit/index.js",
-          "lit/": "./vendor/lit/",
-          "lit-element": "./vendor/lit-element/index.js",
-          "lit-element/": "./vendor/lit-element/",
-          "lit-html": "./vendor/lit-html/lit-html.js",
-          "lit-html/": "./vendor/lit-html/",
-          "@lit/reactive-element": "./vendor/@lit/reactive-element/reactive-element.js",
-          "@lit/reactive-element/": "./vendor/@lit/reactive-element/"
-        }
-      }
-    </script>
     <script type="module" src="./main.js"></script>
   </head>
   <body>

@@ -66,7 +66,7 @@ export class TripConfigForm extends LitElement {
     .duration-pill {
       font-size: 0.8rem;
       font-weight: 600;
-      color: var(--color-primary-hover, #115e59);
+      color: var(--color-primary-text, #115e59);
       background: var(--color-primary-soft, #ccfbf1);
       padding: 3px 10px;
       border-radius: var(--radius-pill, 999px);
@@ -115,7 +115,7 @@ export class TripConfigForm extends LitElement {
       padding: 8px 8px;
       border: 1px solid var(--color-border-strong, #cbd5e1);
       border-radius: var(--radius-sm, 8px);
-      background: var(--color-surface, #ffffff);
+      background: var(--color-input-bg, var(--color-surface, #ffffff));
       color: var(--color-text, #0f172a);
       font-family: inherit;
       font-size: 0.85rem;
@@ -125,7 +125,7 @@ export class TripConfigForm extends LitElement {
     input[type='date']:focus {
       outline: none;
       border-color: var(--color-primary, #0f766e);
-      box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.14);
+      box-shadow: 0 0 0 3px var(--color-focus-ring, rgba(15, 118, 110, 0.14));
     }
 
     .quick-row {
@@ -151,7 +151,7 @@ export class TripConfigForm extends LitElement {
     .quick-btn:hover {
       border-style: solid;
       border-color: var(--color-primary, #0f766e);
-      color: var(--color-primary-hover, #115e59);
+      color: var(--color-primary-text, #115e59);
       background: var(--color-primary-tint, #f0fdfa);
     }
 
@@ -209,7 +209,7 @@ export class TripConfigForm extends LitElement {
     .seg-btn[aria-pressed='true'] {
       background: var(--color-primary, #0f766e);
       border-color: var(--color-primary, #0f766e);
-      color: #ffffff;
+      color: var(--color-primary-on, #ffffff);
     }
 
     .seg-hint {

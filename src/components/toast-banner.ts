@@ -25,8 +25,9 @@ export class ToastBanner extends LitElement {
       gap: 14px;
       padding: 12px 16px;
       border-radius: var(--radius-md, 12px);
-      background: var(--color-text, #0f172a);
-      color: #ffffff;
+      border: 1px solid var(--color-toast-border, transparent);
+      background: var(--color-toast-bg, #0f172a);
+      color: var(--color-toast-text, #ffffff);
       font-size: 0.875rem;
       font-weight: 500;
       box-shadow: var(--shadow-lg, 0 12px 32px rgba(15, 23, 42, 0.14));
@@ -45,7 +46,7 @@ export class ToastBanner extends LitElement {
     .dismiss {
       border: none;
       background: transparent;
-      color: #5eead4;
+      color: var(--color-toast-action, #5eead4);
       font-family: inherit;
       font-size: 0.825rem;
       font-weight: 700;
